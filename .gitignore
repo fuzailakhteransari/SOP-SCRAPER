@@ -1,0 +1,35 @@
+# Local input, generated reports, and caches
+/data/
+/outputs/
+/Outputs/
+/caches/
+/Caches/
+/out/
+/venue_verification_output/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.jsonl
+*_report.txt
+* Report.txt
+* - summary.json
+* - manual_review.html
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local configuration and editor files
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
